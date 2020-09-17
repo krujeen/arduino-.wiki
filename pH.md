@@ -5,3 +5,5 @@
 [How to use a PH probe and sensor](https://www.botshop.co.za/how-to-use-a-ph-probe-and-sensor/)
 
 [PHMeasure add-on for CraftBeerPi 3](https://github.com/JamFfm/PHMeasure)
+
+[pH meter (DIY-4502C) hooked up with Raspberry Pi](https://raspberrypi.stackexchange.com/questions/96653/ph-4502c-ph-sensor-calibration-and-adc-using-mcp3008-pcf8591-and-ads1115)
