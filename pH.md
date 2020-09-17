@@ -3,3 +3,5 @@
 [ เซ็นเซอร์วัดค่า PH ของน้ำ  PH Sensor Module with Probe E-201-C + Arduino module ](https://www.14core.com/wiring-the-ph-power-hydrogen-sensor-bnc-electrode-probe-with-microcontroller/)
 
 [How to use a PH probe and sensor](https://www.botshop.co.za/how-to-use-a-ph-probe-and-sensor/)
+
+[PHMeasure add-on for CraftBeerPi 3](https://github.com/JamFfm/PHMeasure)
